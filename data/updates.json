@@ -1,9 +1,30 @@
 {
   "version": 2,
-  "generatedAt": "2026-11-29T16:13:55.493Z",
+  "generatedAt": "2026-11-30T20:12:36.992Z",
   "timezone": "Europe/Paris",
   "schedule": "quotidien 08:17",
   "entries": [
+    {
+      "id": "rss:/business/customer-stories/netomi-2026",
+      "category": "chatgpt",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "description": "Annonce officielle de OpenAI. Consulte les details dans la source.",
+      "short": "Annonce officielle a decouvrir.",
+      "date": "2026-11-30T08:00:00.000Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "badge": "Nouveau",
+      "importance": 4,
+      "platform": [
+        "iphone",
+        "windows"
+      ],
+      "free": true,
+      "noApi": true,
+      "kind": "web",
+      "icon": "✦",
+      "isLive": true
+    },
     {
       "id": "gh:NousResearch/hermes-agent:v0.23.5",
       "category": "automation",
@@ -341,14 +362,14 @@
       "isLive": true
     },
     {
-      "id": "rss:/business/customer-stories/ifood",
+      "id": "rss:/business/customer-stories/clay-plugins-openai",
       "category": "chatgpt",
-      "title": "How iFood scales coding agents across 15,000 repositories",
+      "title": "Clay helps sales teams win with Codex and ChatGPT",
       "description": "Annonce officielle de OpenAI. Consulte les details dans la source.",
       "short": "Annonce officielle a decouvrir.",
       "date": "2026-11-24T00:00:00.000Z",
       "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/ifood",
+      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
       "badge": "Nouveau",
       "importance": 4,
       "platform": [
@@ -362,14 +383,14 @@
       "isLive": true
     },
     {
-      "id": "rss:/business/customer-stories/clay-plugins-openai",
+      "id": "rss:/business/customer-stories/ifood",
       "category": "chatgpt",
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
+      "title": "How iFood scales coding agents across 15,000 repositories",
       "description": "Annonce officielle de OpenAI. Consulte les details dans la source.",
       "short": "Annonce officielle a decouvrir.",
       "date": "2026-11-24T00:00:00.000Z",
       "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "url": "https://openai.com/business/customer-stories/ifood",
       "badge": "Nouveau",
       "importance": 4,
       "platform": [
@@ -811,27 +832,6 @@
       "date": "2026-11-16T14:54:13Z",
       "source": "GitHub · upstash/context7",
       "url": "https://github.com/upstash/context7/releases/tag/mcpb-v4.7.1",
-      "badge": "Nouveau",
-      "importance": 4,
-      "platform": [
-        "iphone",
-        "windows"
-      ],
-      "free": true,
-      "noApi": true,
-      "kind": "plugin",
-      "icon": "🧩",
-      "isLive": true
-    },
-    {
-      "id": "gh:upstash/context7:ctx7@0.12.0",
-      "category": "plugins",
-      "title": "Context7 · ctx7@0.12.0",
-      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
-      "short": "Nouvelle version disponible.",
-      "date": "2026-11-16T14:53:43Z",
-      "source": "GitHub · upstash/context7",
-      "url": "https://github.com/upstash/context7/releases/tag/ctx7%400.12.0",
       "badge": "Nouveau",
       "importance": 4,
       "platform": [
