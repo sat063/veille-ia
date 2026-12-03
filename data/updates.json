@@ -1,9 +1,51 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-02T04:25:44.558Z",
+  "generatedAt": "2026-12-03T08:59:26.999Z",
   "timezone": "Europe/Paris",
   "schedule": "quotidien 08:17",
   "entries": [
+    {
+      "id": "gh:google-gemini/gemini-cli:v0.72.0",
+      "category": "other",
+      "title": "Gemini CLI · Release v0.72.0",
+      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
+      "short": "Nouvelle version disponible.",
+      "date": "2026-12-02T05:40:47Z",
+      "source": "GitHub · google-gemini/gemini-cli",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0",
+      "badge": "Nouveau",
+      "importance": 3,
+      "platform": [
+        "iphone",
+        "windows"
+      ],
+      "free": true,
+      "noApi": true,
+      "kind": "pc",
+      "icon": "💎",
+      "isLive": true
+    },
+    {
+      "id": "gh:NousResearch/hermes-agent:v0.23.6",
+      "category": "automation",
+      "title": "Hermes Agent · Hermes Agent v0.23.6",
+      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
+      "short": "Nouvelle version disponible.",
+      "date": "2026-12-02T05:35:59Z",
+      "source": "GitHub · NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.6",
+      "badge": "Nouveau",
+      "importance": 5,
+      "platform": [
+        "iphone",
+        "windows"
+      ],
+      "free": true,
+      "noApi": true,
+      "kind": "pc",
+      "icon": "🤖",
+      "isLive": true
+    },
     {
       "id": "gh:openai/codex:rust-v0.173.0",
       "category": "other",
@@ -23,6 +65,48 @@
       "noApi": true,
       "kind": "web",
       "icon": "💻",
+      "isLive": true
+    },
+    {
+      "id": "rss:/index/expanding-our-salesforce-partnership",
+      "category": "chatgpt",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "description": "Annonce officielle de OpenAI. Consulte les details dans la source.",
+      "short": "Annonce officielle a decouvrir.",
+      "date": "2026-12-02T01:05:00.000Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "badge": "Nouveau",
+      "importance": 4,
+      "platform": [
+        "iphone",
+        "windows"
+      ],
+      "free": true,
+      "noApi": true,
+      "kind": "web",
+      "icon": "✦",
+      "isLive": true
+    },
+    {
+      "id": "rss:/index/bringing-dots-to-more-people-in-chatgpt",
+      "category": "chatgpt",
+      "title": "Bringing dots to more people in ChatGPT",
+      "description": "Annonce officielle de OpenAI. Consulte les details dans la source.",
+      "short": "Annonce officielle a decouvrir.",
+      "date": "2026-12-02T00:00:00.000Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "badge": "Nouveau",
+      "importance": 4,
+      "platform": [
+        "iphone",
+        "windows"
+      ],
+      "free": true,
+      "noApi": true,
+      "kind": "web",
+      "icon": "✦",
       "isLive": true
     },
     {
@@ -425,14 +509,14 @@
       "isLive": true
     },
     {
-      "id": "rss:/business/customer-stories/clay-plugins-openai",
+      "id": "rss:/business/customer-stories/ifood",
       "category": "chatgpt",
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
+      "title": "How iFood scales coding agents across 15,000 repositories",
       "description": "Annonce officielle de OpenAI. Consulte les details dans la source.",
       "short": "Annonce officielle a decouvrir.",
       "date": "2026-11-24T00:00:00.000Z",
       "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "url": "https://openai.com/business/customer-stories/ifood",
       "badge": "Nouveau",
       "importance": 4,
       "platform": [
@@ -446,14 +530,14 @@
       "isLive": true
     },
     {
-      "id": "rss:/business/customer-stories/ifood",
+      "id": "rss:/business/customer-stories/clay-plugins-openai",
       "category": "chatgpt",
-      "title": "How iFood scales coding agents across 15,000 repositories",
+      "title": "Clay helps sales teams win with Codex and ChatGPT",
       "description": "Annonce officielle de OpenAI. Consulte les details dans la source.",
       "short": "Annonce officielle a decouvrir.",
       "date": "2026-11-24T00:00:00.000Z",
       "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/ifood",
+      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
       "badge": "Nouveau",
       "importance": 4,
       "platform": [
@@ -748,90 +832,6 @@
       "date": "2026-11-17T17:45:00.000Z",
       "source": "OpenAI",
       "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-      "badge": "Nouveau",
-      "importance": 4,
-      "platform": [
-        "iphone",
-        "windows"
-      ],
-      "free": true,
-      "noApi": true,
-      "kind": "web",
-      "icon": "✦",
-      "isLive": true
-    },
-    {
-      "id": "gh:upstash/context7:mcpb-v4.7.3",
-      "category": "plugins",
-      "title": "Context7 · context7.mcpb 4.7.3",
-      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
-      "short": "Nouvelle version disponible.",
-      "date": "2026-11-17T13:51:44Z",
-      "source": "GitHub · upstash/context7",
-      "url": "https://github.com/upstash/context7/releases/tag/mcpb-v4.7.3",
-      "badge": "Nouveau",
-      "importance": 4,
-      "platform": [
-        "iphone",
-        "windows"
-      ],
-      "free": true,
-      "noApi": true,
-      "kind": "plugin",
-      "icon": "🧩",
-      "isLive": true
-    },
-    {
-      "id": "gh:upstash/context7:ctx7@0.12.2",
-      "category": "plugins",
-      "title": "Context7 · ctx7@0.12.2",
-      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
-      "short": "Nouvelle version disponible.",
-      "date": "2026-11-17T13:51:04Z",
-      "source": "GitHub · upstash/context7",
-      "url": "https://github.com/upstash/context7/releases/tag/ctx7%400.12.2",
-      "badge": "Nouveau",
-      "importance": 4,
-      "platform": [
-        "iphone",
-        "windows"
-      ],
-      "free": true,
-      "noApi": true,
-      "kind": "plugin",
-      "icon": "🧩",
-      "isLive": true
-    },
-    {
-      "id": "gh:upstash/context7:mcpb-v4.7.2",
-      "category": "plugins",
-      "title": "Context7 · context7.mcpb 4.7.2",
-      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
-      "short": "Nouvelle version disponible.",
-      "date": "2026-11-17T12:50:45Z",
-      "source": "GitHub · upstash/context7",
-      "url": "https://github.com/upstash/context7/releases/tag/mcpb-v4.7.2",
-      "badge": "Nouveau",
-      "importance": 4,
-      "platform": [
-        "iphone",
-        "windows"
-      ],
-      "free": true,
-      "noApi": true,
-      "kind": "plugin",
-      "icon": "🧩",
-      "isLive": true
-    },
-    {
-      "id": "rss:/index/introducing-chatgpt-for-sales",
-      "category": "chatgpt",
-      "title": "Introducing ChatGPT for Sales",
-      "description": "Annonce officielle de OpenAI. Consulte les details dans la source.",
-      "short": "Annonce officielle a decouvrir.",
-      "date": "2026-11-17T08:00:00.000Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/introducing-chatgpt-for-sales",
       "badge": "Nouveau",
       "importance": 4,
       "platform": [
