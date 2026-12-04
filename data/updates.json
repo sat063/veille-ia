@@ -1,9 +1,114 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-03T08:59:26.999Z",
+  "generatedAt": "2026-12-04T15:55:03.682Z",
   "timezone": "Europe/Paris",
   "schedule": "quotidien 08:17",
   "entries": [
+    {
+      "id": "gh:upstash/context7:mcpb-v4.9.4",
+      "category": "plugins",
+      "title": "Context7 · context7.mcpb 4.9.4",
+      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
+      "short": "Nouvelle version disponible.",
+      "date": "2026-12-04T11:36:40Z",
+      "source": "GitHub · upstash/context7",
+      "url": "https://github.com/upstash/context7/releases/tag/mcpb-v4.9.4",
+      "badge": "Nouveau",
+      "importance": 4,
+      "platform": [
+        "iphone",
+        "windows"
+      ],
+      "free": true,
+      "noApi": true,
+      "kind": "plugin",
+      "icon": "🧩",
+      "isLive": true
+    },
+    {
+      "id": "gh:upstash/context7:@upstash/context7-mcp@4.9.4",
+      "category": "plugins",
+      "title": "Context7 · @upstash/context7-mcp@4.9.4",
+      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
+      "short": "Nouvelle version disponible.",
+      "date": "2026-12-04T11:36:19Z",
+      "source": "GitHub · upstash/context7",
+      "url": "https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.4",
+      "badge": "Nouveau",
+      "importance": 4,
+      "platform": [
+        "iphone",
+        "windows"
+      ],
+      "free": true,
+      "noApi": true,
+      "kind": "plugin",
+      "icon": "🧩",
+      "isLive": true
+    },
+    {
+      "id": "gh:ollama/ollama:v0.40.21",
+      "category": "local",
+      "title": "Ollama · v0.40.21",
+      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
+      "short": "Nouvelle version disponible.",
+      "date": "2026-12-04T03:20:31Z",
+      "source": "GitHub · ollama/ollama",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
+      "badge": "Nouveau",
+      "importance": 5,
+      "platform": [
+        "iphone",
+        "windows"
+      ],
+      "free": true,
+      "noApi": true,
+      "kind": "pc",
+      "icon": "🦙",
+      "isLive": true
+    },
+    {
+      "id": "gh:openai/codex:rust-v0.174.0",
+      "category": "other",
+      "title": "Codex · 0.174.0",
+      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
+      "short": "Nouvelle version disponible.",
+      "date": "2026-12-04T02:05:06Z",
+      "source": "GitHub · openai/codex",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
+      "badge": "Nouveau",
+      "importance": 4,
+      "platform": [
+        "iphone",
+        "windows"
+      ],
+      "free": true,
+      "noApi": true,
+      "kind": "web",
+      "icon": "💻",
+      "isLive": true
+    },
+    {
+      "id": "gh:upstash/context7:mcpb-v4.9.3",
+      "category": "plugins",
+      "title": "Context7 · context7.mcpb 4.9.3",
+      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
+      "short": "Nouvelle version disponible.",
+      "date": "2026-12-03T11:06:28Z",
+      "source": "GitHub · upstash/context7",
+      "url": "https://github.com/upstash/context7/releases/tag/mcpb-v4.9.3",
+      "badge": "Nouveau",
+      "importance": 4,
+      "platform": [
+        "iphone",
+        "windows"
+      ],
+      "free": true,
+      "noApi": true,
+      "kind": "plugin",
+      "icon": "🧩",
+      "isLive": true
+    },
     {
       "id": "gh:google-gemini/gemini-cli:v0.72.0",
       "category": "other",
@@ -170,6 +275,27 @@
       "noApi": true,
       "kind": "web",
       "icon": "✦",
+      "isLive": true
+    },
+    {
+      "id": "gh:ollama/ollama:v0.40.20",
+      "category": "local",
+      "title": "Ollama · v0.40.20",
+      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
+      "short": "Nouvelle version disponible.",
+      "date": "2026-11-28T23:06:39Z",
+      "source": "GitHub · ollama/ollama",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20",
+      "badge": "Nouveau",
+      "importance": 5,
+      "platform": [
+        "iphone",
+        "windows"
+      ],
+      "free": true,
+      "noApi": true,
+      "kind": "pc",
+      "icon": "🦙",
       "isLive": true
     },
     {
@@ -509,14 +635,14 @@
       "isLive": true
     },
     {
-      "id": "rss:/business/customer-stories/ifood",
+      "id": "rss:/business/customer-stories/clay-plugins-openai",
       "category": "chatgpt",
-      "title": "How iFood scales coding agents across 15,000 repositories",
+      "title": "Clay helps sales teams win with Codex and ChatGPT",
       "description": "Annonce officielle de OpenAI. Consulte les details dans la source.",
       "short": "Annonce officielle a decouvrir.",
       "date": "2026-11-24T00:00:00.000Z",
       "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/ifood",
+      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
       "badge": "Nouveau",
       "importance": 4,
       "platform": [
@@ -530,14 +656,14 @@
       "isLive": true
     },
     {
-      "id": "rss:/business/customer-stories/clay-plugins-openai",
+      "id": "rss:/business/customer-stories/ifood",
       "category": "chatgpt",
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
+      "title": "How iFood scales coding agents across 15,000 repositories",
       "description": "Annonce officielle de OpenAI. Consulte les details dans la source.",
       "short": "Annonce officielle a decouvrir.",
       "date": "2026-11-24T00:00:00.000Z",
       "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "url": "https://openai.com/business/customer-stories/ifood",
       "badge": "Nouveau",
       "importance": 4,
       "platform": [
@@ -706,132 +832,6 @@
       "date": "2026-11-19T00:00:00.000Z",
       "source": "OpenAI",
       "url": "https://openai.com/business/learn/codex-security-plugin-demo",
-      "badge": "Nouveau",
-      "importance": 4,
-      "platform": [
-        "iphone",
-        "windows"
-      ],
-      "free": true,
-      "noApi": true,
-      "kind": "web",
-      "icon": "✦",
-      "isLive": true
-    },
-    {
-      "id": "rss:/business/customer-stories/sumitomo-life",
-      "category": "chatgpt",
-      "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-      "description": "Annonce officielle de OpenAI. Consulte les details dans la source.",
-      "short": "Annonce officielle a decouvrir.",
-      "date": "2026-11-18T08:00:00.000Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/sumitomo-life",
-      "badge": "Nouveau",
-      "importance": 4,
-      "platform": [
-        "iphone",
-        "windows"
-      ],
-      "free": true,
-      "noApi": true,
-      "kind": "web",
-      "icon": "✦",
-      "isLive": true
-    },
-    {
-      "id": "rss:/index/inside-the-codex-sandbox",
-      "category": "chatgpt",
-      "title": "Inside the Codex sandbox",
-      "description": "Annonce officielle de OpenAI. Consulte les details dans la source.",
-      "short": "Annonce officielle a decouvrir.",
-      "date": "2026-11-18T08:00:00.000Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/inside-the-codex-sandbox",
-      "badge": "Nouveau",
-      "importance": 4,
-      "platform": [
-        "iphone",
-        "windows"
-      ],
-      "free": true,
-      "noApi": true,
-      "kind": "web",
-      "icon": "✦",
-      "isLive": true
-    },
-    {
-      "id": "gh:openai/codex:rust-v0.170.0",
-      "category": "other",
-      "title": "Codex · 0.170.0",
-      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
-      "short": "Nouvelle version disponible.",
-      "date": "2026-11-18T03:40:48Z",
-      "source": "GitHub · openai/codex",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.170.0",
-      "badge": "Nouveau",
-      "importance": 4,
-      "platform": [
-        "iphone",
-        "windows"
-      ],
-      "free": true,
-      "noApi": true,
-      "kind": "web",
-      "icon": "💻",
-      "isLive": true
-    },
-    {
-      "id": "rss:/index/le-groupe-figaro-and-openai-announce-partnership",
-      "category": "chatgpt",
-      "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
-      "description": "Annonce officielle de OpenAI. Consulte les details dans la source.",
-      "short": "Annonce officielle a decouvrir.",
-      "date": "2026-11-18T00:00:00.000Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
-      "badge": "Nouveau",
-      "importance": 4,
-      "platform": [
-        "iphone",
-        "windows"
-      ],
-      "free": true,
-      "noApi": true,
-      "kind": "web",
-      "icon": "✦",
-      "isLive": true
-    },
-    {
-      "id": "gh:openai/codex:rust-v0.169.1",
-      "category": "other",
-      "title": "Codex · 0.169.1",
-      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
-      "short": "Nouvelle version disponible.",
-      "date": "2026-11-17T22:21:10Z",
-      "source": "GitHub · openai/codex",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.169.1",
-      "badge": "Nouveau",
-      "importance": 4,
-      "platform": [
-        "iphone",
-        "windows"
-      ],
-      "free": true,
-      "noApi": true,
-      "kind": "web",
-      "icon": "💻",
-      "isLive": true
-    },
-    {
-      "id": "rss:/index/introducing-gpt-6-2-astra-sol",
-      "category": "chatgpt",
-      "title": "Introducing GPT-6.2 Astra and Sol",
-      "description": "Annonce officielle de OpenAI. Consulte les details dans la source.",
-      "short": "Annonce officielle a decouvrir.",
-      "date": "2026-11-17T17:45:00.000Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
       "badge": "Nouveau",
       "importance": 4,
       "platform": [
