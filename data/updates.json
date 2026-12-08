@@ -1,9 +1,114 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-07T20:44:15.774Z",
+  "generatedAt": "2026-12-08T19:29:40.028Z",
   "timezone": "Europe/Paris",
   "schedule": "quotidien 08:17",
   "entries": [
+    {
+      "id": "gh:upstash/context7:mcpb-v4.9.8",
+      "category": "plugins",
+      "title": "Context7 · context7.mcpb 4.9.8",
+      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
+      "short": "Nouvelle version disponible.",
+      "date": "2026-12-08T12:45:28Z",
+      "source": "GitHub · upstash/context7",
+      "url": "https://github.com/upstash/context7/releases/tag/mcpb-v4.9.8",
+      "badge": "Nouveau",
+      "importance": 4,
+      "platform": [
+        "iphone",
+        "windows"
+      ],
+      "free": true,
+      "noApi": true,
+      "kind": "plugin",
+      "icon": "🧩",
+      "isLive": true
+    },
+    {
+      "id": "gh:upstash/context7:@upstash/context7-mcp@4.9.8",
+      "category": "plugins",
+      "title": "Context7 · @upstash/context7-mcp@4.9.8",
+      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
+      "short": "Nouvelle version disponible.",
+      "date": "2026-12-08T12:45:01Z",
+      "source": "GitHub · upstash/context7",
+      "url": "https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.8",
+      "badge": "Nouveau",
+      "importance": 4,
+      "platform": [
+        "iphone",
+        "windows"
+      ],
+      "free": true,
+      "noApi": true,
+      "kind": "plugin",
+      "icon": "🧩",
+      "isLive": true
+    },
+    {
+      "id": "gh:upstash/context7:ctx7@0.13.2",
+      "category": "plugins",
+      "title": "Context7 · ctx7@0.13.2",
+      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
+      "short": "Nouvelle version disponible.",
+      "date": "2026-12-08T12:44:58Z",
+      "source": "GitHub · upstash/context7",
+      "url": "https://github.com/upstash/context7/releases/tag/ctx7%400.13.2",
+      "badge": "Nouveau",
+      "importance": 4,
+      "platform": [
+        "iphone",
+        "windows"
+      ],
+      "free": true,
+      "noApi": true,
+      "kind": "plugin",
+      "icon": "🧩",
+      "isLive": true
+    },
+    {
+      "id": "gh:NousResearch/hermes-agent:v1.0.0",
+      "category": "automation",
+      "title": "Hermes Agent · Hermes Agent v1.0.0 — The Olympus Release",
+      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
+      "short": "Nouvelle version disponible.",
+      "date": "2026-12-08T12:23:18Z",
+      "source": "GitHub · NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
+      "badge": "Nouveau",
+      "importance": 5,
+      "platform": [
+        "iphone",
+        "windows"
+      ],
+      "free": true,
+      "noApi": true,
+      "kind": "pc",
+      "icon": "🤖",
+      "isLive": true
+    },
+    {
+      "id": "rss:/business/customer-stories/perplexity-builds-and-secures-codex",
+      "category": "chatgpt",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "description": "Annonce officielle de OpenAI. Consulte les details dans la source.",
+      "short": "Annonce officielle a decouvrir.",
+      "date": "2026-12-08T08:00:00.000Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "badge": "Nouveau",
+      "importance": 4,
+      "platform": [
+        "iphone",
+        "windows"
+      ],
+      "free": true,
+      "noApi": true,
+      "kind": "web",
+      "icon": "✦",
+      "isLive": true
+    },
     {
       "id": "gh:upstash/context7:mcpb-v4.9.7",
       "category": "plugins",
@@ -737,111 +842,6 @@
       "noApi": true,
       "kind": "pc",
       "icon": "🦙",
-      "isLive": true
-    },
-    {
-      "id": "gh:google-gemini/gemini-cli:v0.71.1",
-      "category": "other",
-      "title": "Gemini CLI · Release v0.71.1",
-      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
-      "short": "Nouvelle version disponible.",
-      "date": "2026-11-24T03:50:24Z",
-      "source": "GitHub · google-gemini/gemini-cli",
-      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.1",
-      "badge": "Nouveau",
-      "importance": 3,
-      "platform": [
-        "iphone",
-        "windows"
-      ],
-      "free": true,
-      "noApi": true,
-      "kind": "pc",
-      "icon": "💎",
-      "isLive": true
-    },
-    {
-      "id": "gh:google-gemini/gemini-cli:v0.71.0",
-      "category": "other",
-      "title": "Gemini CLI · Release v0.71.0",
-      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
-      "short": "Nouvelle version disponible.",
-      "date": "2026-11-24T01:16:44Z",
-      "source": "GitHub · google-gemini/gemini-cli",
-      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.0",
-      "badge": "Nouveau",
-      "importance": 3,
-      "platform": [
-        "iphone",
-        "windows"
-      ],
-      "free": true,
-      "noApi": true,
-      "kind": "pc",
-      "icon": "💎",
-      "isLive": true
-    },
-    {
-      "id": "gh:openai/codex:rust-v0.172.0",
-      "category": "other",
-      "title": "Codex · 0.172.0",
-      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
-      "short": "Nouvelle version disponible.",
-      "date": "2026-11-24T00:03:55Z",
-      "source": "GitHub · openai/codex",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.172.0",
-      "badge": "Nouveau",
-      "importance": 4,
-      "platform": [
-        "iphone",
-        "windows"
-      ],
-      "free": true,
-      "noApi": true,
-      "kind": "web",
-      "icon": "💻",
-      "isLive": true
-    },
-    {
-      "id": "rss:/business/customer-stories/ifood",
-      "category": "chatgpt",
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "description": "Annonce officielle de OpenAI. Consulte les details dans la source.",
-      "short": "Annonce officielle a decouvrir.",
-      "date": "2026-11-24T00:00:00.000Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/ifood",
-      "badge": "Nouveau",
-      "importance": 4,
-      "platform": [
-        "iphone",
-        "windows"
-      ],
-      "free": true,
-      "noApi": true,
-      "kind": "web",
-      "icon": "✦",
-      "isLive": true
-    },
-    {
-      "id": "rss:/business/customer-stories/clay-plugins-openai",
-      "category": "chatgpt",
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "description": "Annonce officielle de OpenAI. Consulte les details dans la source.",
-      "short": "Annonce officielle a decouvrir.",
-      "date": "2026-11-24T00:00:00.000Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "badge": "Nouveau",
-      "importance": 4,
-      "platform": [
-        "iphone",
-        "windows"
-      ],
-      "free": true,
-      "noApi": true,
-      "kind": "web",
-      "icon": "✦",
       "isLive": true
     }
   ]
