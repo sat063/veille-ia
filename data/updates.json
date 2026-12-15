@@ -1,9 +1,93 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-13T22:49:41.707Z",
+  "generatedAt": "2026-12-15T03:34:07.485Z",
   "timezone": "Europe/Paris",
   "schedule": "quotidien 08:17",
   "entries": [
+    {
+      "id": "gh:NousResearch/hermes-agent:v1.0.4",
+      "category": "automation",
+      "title": "Hermes Agent · Hermes Agent v1.0.4",
+      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
+      "short": "Nouvelle version disponible.",
+      "date": "2026-12-14T15:00:28Z",
+      "source": "GitHub · NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.4",
+      "badge": "Nouveau",
+      "importance": 5,
+      "platform": [
+        "iphone",
+        "windows"
+      ],
+      "free": true,
+      "noApi": true,
+      "kind": "pc",
+      "icon": "🤖",
+      "isLive": true
+    },
+    {
+      "id": "rss:/business/customer-stories/mixi-codex",
+      "category": "chatgpt",
+      "title": "How teams across MIXI build software with Codex",
+      "description": "Annonce officielle de OpenAI. Consulte les details dans la source.",
+      "short": "Annonce officielle a decouvrir.",
+      "date": "2026-12-14T00:00:00.000Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "badge": "Nouveau",
+      "importance": 4,
+      "platform": [
+        "iphone",
+        "windows"
+      ],
+      "free": true,
+      "noApi": true,
+      "kind": "web",
+      "icon": "✦",
+      "isLive": true
+    },
+    {
+      "id": "rss:/business/customer-stories/coderabbit-design-production-codex",
+      "category": "chatgpt",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "description": "Annonce officielle de OpenAI. Consulte les details dans la source.",
+      "short": "Annonce officielle a decouvrir.",
+      "date": "2026-12-14T00:00:00.000Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "badge": "Nouveau",
+      "importance": 4,
+      "platform": [
+        "iphone",
+        "windows"
+      ],
+      "free": true,
+      "noApi": true,
+      "kind": "web",
+      "icon": "✦",
+      "isLive": true
+    },
+    {
+      "id": "rss:/business/customer-stories/ollive-ai-decisions-api",
+      "category": "chatgpt",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "description": "Annonce officielle de OpenAI. Consulte les details dans la source.",
+      "short": "Annonce officielle a decouvrir.",
+      "date": "2026-12-14T00:00:00.000Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "badge": "Nouveau",
+      "importance": 4,
+      "platform": [
+        "iphone",
+        "windows"
+      ],
+      "free": true,
+      "noApi": true,
+      "kind": "web",
+      "icon": "✦",
+      "isLive": true
+    },
     {
       "id": "gh:openai/codex:rust-v0.177.4",
       "category": "other",
@@ -173,6 +257,27 @@
       "isLive": true
     },
     {
+      "id": "rss:/products/release-notes",
+      "category": "chatgpt",
+      "title": "GPT-6.3 Astra in ChatGPT, Codex, and the API",
+      "description": "Annonce officielle de OpenAI. Consulte les details dans la source.",
+      "short": "Annonce officielle a decouvrir.",
+      "date": "2026-12-11T00:00:00.000Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/products/release-notes#CL-20261211-APIP-665",
+      "badge": "Nouveau",
+      "importance": 4,
+      "platform": [
+        "iphone",
+        "windows"
+      ],
+      "free": true,
+      "noApi": true,
+      "kind": "web",
+      "icon": "✦",
+      "isLive": true
+    },
+    {
       "id": "gh:upstash/context7:mcpb-v4.9.9",
       "category": "plugins",
       "title": "Context7 · context7.mcpb 4.9.9",
@@ -212,27 +317,6 @@
       "noApi": true,
       "kind": "plugin",
       "icon": "🧩",
-      "isLive": true
-    },
-    {
-      "id": "rss:/products/release-notes",
-      "category": "chatgpt",
-      "title": "Shop ChatGPT Images designs and merchandise",
-      "description": "Annonce officielle de OpenAI. Consulte les details dans la source.",
-      "short": "Annonce officielle a decouvrir.",
-      "date": "2026-12-10T00:00:00.000Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/products/release-notes#CL-20261210-CHAT-657",
-      "badge": "Nouveau",
-      "importance": 4,
-      "platform": [
-        "iphone",
-        "windows"
-      ],
-      "free": true,
-      "noApi": true,
-      "kind": "web",
-      "icon": "✦",
       "isLive": true
     },
     {
@@ -748,90 +832,6 @@
       "date": "2026-12-02T01:05:00.000Z",
       "source": "OpenAI",
       "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "badge": "Nouveau",
-      "importance": 4,
-      "platform": [
-        "iphone",
-        "windows"
-      ],
-      "free": true,
-      "noApi": true,
-      "kind": "web",
-      "icon": "✦",
-      "isLive": true
-    },
-    {
-      "id": "rss:/index/bringing-dots-to-more-people-in-chatgpt",
-      "category": "chatgpt",
-      "title": "Bringing dots to more people in ChatGPT",
-      "description": "Annonce officielle de OpenAI. Consulte les details dans la source.",
-      "short": "Annonce officielle a decouvrir.",
-      "date": "2026-12-02T00:00:00.000Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "badge": "Nouveau",
-      "importance": 4,
-      "platform": [
-        "iphone",
-        "windows"
-      ],
-      "free": true,
-      "noApi": true,
-      "kind": "web",
-      "icon": "✦",
-      "isLive": true
-    },
-    {
-      "id": "gh:upstash/context7:mcpb-v4.9.2",
-      "category": "plugins",
-      "title": "Context7 · context7.mcpb 4.9.2",
-      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
-      "short": "Nouvelle version disponible.",
-      "date": "2026-12-01T09:17:41Z",
-      "source": "GitHub · upstash/context7",
-      "url": "https://github.com/upstash/context7/releases/tag/mcpb-v4.9.2",
-      "badge": "Nouveau",
-      "importance": 4,
-      "platform": [
-        "iphone",
-        "windows"
-      ],
-      "free": true,
-      "noApi": true,
-      "kind": "plugin",
-      "icon": "🧩",
-      "isLive": true
-    },
-    {
-      "id": "gh:upstash/context7:@upstash/context7-mcp@4.9.2",
-      "category": "plugins",
-      "title": "Context7 · @upstash/context7-mcp@4.9.2",
-      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
-      "short": "Nouvelle version disponible.",
-      "date": "2026-12-01T09:17:18Z",
-      "source": "GitHub · upstash/context7",
-      "url": "https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.2",
-      "badge": "Nouveau",
-      "importance": 4,
-      "platform": [
-        "iphone",
-        "windows"
-      ],
-      "free": true,
-      "noApi": true,
-      "kind": "plugin",
-      "icon": "🧩",
-      "isLive": true
-    },
-    {
-      "id": "rss:/business/customer-stories/netomi-2026",
-      "category": "chatgpt",
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "description": "Annonce officielle de OpenAI. Consulte les details dans la source.",
-      "short": "Annonce officielle a decouvrir.",
-      "date": "2026-11-30T08:00:00.000Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
       "badge": "Nouveau",
       "importance": 4,
       "platform": [
