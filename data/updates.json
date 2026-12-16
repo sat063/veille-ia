@@ -1,9 +1,114 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-15T03:34:07.485Z",
+  "generatedAt": "2026-12-16T02:55:38.365Z",
   "timezone": "Europe/Paris",
   "schedule": "quotidien 08:17",
   "entries": [
+    {
+      "id": "gh:upstash/context7:mcpb-v4.9.11",
+      "category": "plugins",
+      "title": "Context7 · context7.mcpb 4.9.11",
+      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
+      "short": "Nouvelle version disponible.",
+      "date": "2026-12-15T22:18:56Z",
+      "source": "GitHub · upstash/context7",
+      "url": "https://github.com/upstash/context7/releases/tag/mcpb-v4.9.11",
+      "badge": "Nouveau",
+      "importance": 4,
+      "platform": [
+        "iphone",
+        "windows"
+      ],
+      "free": true,
+      "noApi": true,
+      "kind": "plugin",
+      "icon": "🧩",
+      "isLive": true
+    },
+    {
+      "id": "gh:openai/codex:rust-v0.178.0",
+      "category": "other",
+      "title": "Codex · 0.178.0",
+      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
+      "short": "Nouvelle version disponible.",
+      "date": "2026-12-15T22:13:51Z",
+      "source": "GitHub · openai/codex",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0",
+      "badge": "Nouveau",
+      "importance": 4,
+      "platform": [
+        "iphone",
+        "windows"
+      ],
+      "free": true,
+      "noApi": true,
+      "kind": "web",
+      "icon": "💻",
+      "isLive": true
+    },
+    {
+      "id": "gh:google-gemini/gemini-cli:v0.74.0",
+      "category": "other",
+      "title": "Gemini CLI · Release v0.74.0",
+      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
+      "short": "Nouvelle version disponible.",
+      "date": "2026-12-15T21:16:30Z",
+      "source": "GitHub · google-gemini/gemini-cli",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0",
+      "badge": "Nouveau",
+      "importance": 3,
+      "platform": [
+        "iphone",
+        "windows"
+      ],
+      "free": true,
+      "noApi": true,
+      "kind": "pc",
+      "icon": "💎",
+      "isLive": true
+    },
+    {
+      "id": "gh:upstash/context7:mcpb-v4.9.10",
+      "category": "plugins",
+      "title": "Context7 · context7.mcpb 4.9.10",
+      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
+      "short": "Nouvelle version disponible.",
+      "date": "2026-12-15T17:41:52Z",
+      "source": "GitHub · upstash/context7",
+      "url": "https://github.com/upstash/context7/releases/tag/mcpb-v4.9.10",
+      "badge": "Nouveau",
+      "importance": 4,
+      "platform": [
+        "iphone",
+        "windows"
+      ],
+      "free": true,
+      "noApi": true,
+      "kind": "plugin",
+      "icon": "🧩",
+      "isLive": true
+    },
+    {
+      "id": "gh:upstash/context7:ctx7@0.13.4",
+      "category": "plugins",
+      "title": "Context7 · ctx7@0.13.4",
+      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
+      "short": "Nouvelle version disponible.",
+      "date": "2026-12-15T17:41:21Z",
+      "source": "GitHub · upstash/context7",
+      "url": "https://github.com/upstash/context7/releases/tag/ctx7%400.13.4",
+      "badge": "Nouveau",
+      "importance": 4,
+      "platform": [
+        "iphone",
+        "windows"
+      ],
+      "free": true,
+      "noApi": true,
+      "kind": "plugin",
+      "icon": "🧩",
+      "isLive": true
+    },
     {
       "id": "gh:NousResearch/hermes-agent:v1.0.4",
       "category": "automation",
@@ -26,14 +131,14 @@
       "isLive": true
     },
     {
-      "id": "rss:/business/customer-stories/mixi-codex",
+      "id": "rss:/business/customer-stories/ollive-ai-decisions-api",
       "category": "chatgpt",
-      "title": "How teams across MIXI build software with Codex",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
       "description": "Annonce officielle de OpenAI. Consulte les details dans la source.",
       "short": "Annonce officielle a decouvrir.",
       "date": "2026-12-14T00:00:00.000Z",
       "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
       "badge": "Nouveau",
       "importance": 4,
       "platform": [
@@ -68,14 +173,14 @@
       "isLive": true
     },
     {
-      "id": "rss:/business/customer-stories/ollive-ai-decisions-api",
+      "id": "rss:/business/customer-stories/mixi-codex",
       "category": "chatgpt",
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "title": "How teams across MIXI build software with Codex",
       "description": "Annonce officielle de OpenAI. Consulte les details dans la source.",
       "short": "Annonce officielle a decouvrir.",
       "date": "2026-12-14T00:00:00.000Z",
       "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
       "badge": "Nouveau",
       "importance": 4,
       "platform": [
@@ -727,111 +832,6 @@
       "date": "2026-12-04T00:00:00.000Z",
       "source": "OpenAI",
       "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "badge": "Nouveau",
-      "importance": 4,
-      "platform": [
-        "iphone",
-        "windows"
-      ],
-      "free": true,
-      "noApi": true,
-      "kind": "web",
-      "icon": "✦",
-      "isLive": true
-    },
-    {
-      "id": "gh:upstash/context7:mcpb-v4.9.3",
-      "category": "plugins",
-      "title": "Context7 · context7.mcpb 4.9.3",
-      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
-      "short": "Nouvelle version disponible.",
-      "date": "2026-12-03T11:06:28Z",
-      "source": "GitHub · upstash/context7",
-      "url": "https://github.com/upstash/context7/releases/tag/mcpb-v4.9.3",
-      "badge": "Nouveau",
-      "importance": 4,
-      "platform": [
-        "iphone",
-        "windows"
-      ],
-      "free": true,
-      "noApi": true,
-      "kind": "plugin",
-      "icon": "🧩",
-      "isLive": true
-    },
-    {
-      "id": "gh:google-gemini/gemini-cli:v0.72.0",
-      "category": "other",
-      "title": "Gemini CLI · Release v0.72.0",
-      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
-      "short": "Nouvelle version disponible.",
-      "date": "2026-12-02T05:40:47Z",
-      "source": "GitHub · google-gemini/gemini-cli",
-      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0",
-      "badge": "Nouveau",
-      "importance": 3,
-      "platform": [
-        "iphone",
-        "windows"
-      ],
-      "free": true,
-      "noApi": true,
-      "kind": "pc",
-      "icon": "💎",
-      "isLive": true
-    },
-    {
-      "id": "gh:NousResearch/hermes-agent:v0.23.6",
-      "category": "automation",
-      "title": "Hermes Agent · Hermes Agent v0.23.6",
-      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
-      "short": "Nouvelle version disponible.",
-      "date": "2026-12-02T05:35:59Z",
-      "source": "GitHub · NousResearch/hermes-agent",
-      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.6",
-      "badge": "Nouveau",
-      "importance": 5,
-      "platform": [
-        "iphone",
-        "windows"
-      ],
-      "free": true,
-      "noApi": true,
-      "kind": "pc",
-      "icon": "🤖",
-      "isLive": true
-    },
-    {
-      "id": "gh:openai/codex:rust-v0.173.0",
-      "category": "other",
-      "title": "Codex · 0.173.0",
-      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
-      "short": "Nouvelle version disponible.",
-      "date": "2026-12-02T02:16:28Z",
-      "source": "GitHub · openai/codex",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0",
-      "badge": "Nouveau",
-      "importance": 4,
-      "platform": [
-        "iphone",
-        "windows"
-      ],
-      "free": true,
-      "noApi": true,
-      "kind": "web",
-      "icon": "💻",
-      "isLive": true
-    },
-    {
-      "id": "rss:/index/expanding-our-salesforce-partnership",
-      "category": "chatgpt",
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "description": "Annonce officielle de OpenAI. Consulte les details dans la source.",
-      "short": "Annonce officielle a decouvrir.",
-      "date": "2026-12-02T01:05:00.000Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
       "badge": "Nouveau",
       "importance": 4,
       "platform": [
