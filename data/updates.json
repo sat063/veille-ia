@@ -1,9 +1,72 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-16T17:56:24.824Z",
+  "generatedAt": "2026-12-17T14:18:49.648Z",
   "timezone": "Europe/Paris",
   "schedule": "quotidien 08:17",
   "entries": [
+    {
+      "id": "gh:upstash/context7:mcpb-v4.9.14",
+      "category": "plugins",
+      "title": "Context7 · context7.mcpb 4.9.14",
+      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
+      "short": "Nouvelle version disponible.",
+      "date": "2026-12-17T10:29:51Z",
+      "source": "GitHub · upstash/context7",
+      "url": "https://github.com/upstash/context7/releases/tag/mcpb-v4.9.14",
+      "badge": "Nouveau",
+      "importance": 4,
+      "platform": [
+        "iphone",
+        "windows"
+      ],
+      "free": true,
+      "noApi": true,
+      "kind": "plugin",
+      "icon": "🧩",
+      "isLive": true
+    },
+    {
+      "id": "gh:upstash/context7:@upstash/context7-mcp@4.9.14",
+      "category": "plugins",
+      "title": "Context7 · @upstash/context7-mcp@4.9.14",
+      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
+      "short": "Nouvelle version disponible.",
+      "date": "2026-12-17T10:29:23Z",
+      "source": "GitHub · upstash/context7",
+      "url": "https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.14",
+      "badge": "Nouveau",
+      "importance": 4,
+      "platform": [
+        "iphone",
+        "windows"
+      ],
+      "free": true,
+      "noApi": true,
+      "kind": "plugin",
+      "icon": "🧩",
+      "isLive": true
+    },
+    {
+      "id": "gh:NousResearch/hermes-agent:v1.0.6",
+      "category": "automation",
+      "title": "Hermes Agent · Hermes Agent v1.0.6",
+      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
+      "short": "Nouvelle version disponible.",
+      "date": "2026-12-16T23:03:13Z",
+      "source": "GitHub · NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.6",
+      "badge": "Nouveau",
+      "importance": 5,
+      "platform": [
+        "iphone",
+        "windows"
+      ],
+      "free": true,
+      "noApi": true,
+      "kind": "pc",
+      "icon": "🤖",
+      "isLive": true
+    },
     {
       "id": "gh:upstash/context7:mcpb-v4.9.13",
       "category": "plugins",
@@ -194,6 +257,48 @@
       "isLive": true
     },
     {
+      "id": "rss:/products/release-notes",
+      "category": "chatgpt",
+      "title": "Email your dot on ChatGPT Plus",
+      "description": "Annonce officielle de OpenAI. Consulte les details dans la source.",
+      "short": "Annonce officielle a decouvrir.",
+      "date": "2026-12-15T00:00:00.000Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/products/release-notes#CL-20261215-CHAT-674",
+      "badge": "Nouveau",
+      "importance": 4,
+      "platform": [
+        "iphone",
+        "windows"
+      ],
+      "free": true,
+      "noApi": true,
+      "kind": "web",
+      "icon": "✦",
+      "isLive": true
+    },
+    {
+      "id": "gh:ollama/ollama:v0.40.23",
+      "category": "local",
+      "title": "Ollama · v0.40.23",
+      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
+      "short": "Nouvelle version disponible.",
+      "date": "2026-12-14T20:48:44Z",
+      "source": "GitHub · ollama/ollama",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23",
+      "badge": "Nouveau",
+      "importance": 5,
+      "platform": [
+        "iphone",
+        "windows"
+      ],
+      "free": true,
+      "noApi": true,
+      "kind": "pc",
+      "icon": "🦙",
+      "isLive": true
+    },
+    {
       "id": "gh:NousResearch/hermes-agent:v1.0.4",
       "category": "automation",
       "title": "Hermes Agent · Hermes Agent v1.0.4",
@@ -215,14 +320,14 @@
       "isLive": true
     },
     {
-      "id": "rss:/business/customer-stories/ollive-ai-decisions-api",
+      "id": "rss:/business/customer-stories/coderabbit-design-production-codex",
       "category": "chatgpt",
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
       "description": "Annonce officielle de OpenAI. Consulte les details dans la source.",
       "short": "Annonce officielle a decouvrir.",
       "date": "2026-12-14T00:00:00.000Z",
       "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
       "badge": "Nouveau",
       "importance": 4,
       "platform": [
@@ -257,14 +362,14 @@
       "isLive": true
     },
     {
-      "id": "rss:/business/customer-stories/coderabbit-design-production-codex",
+      "id": "rss:/business/customer-stories/ollive-ai-decisions-api",
       "category": "chatgpt",
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
       "description": "Annonce officielle de OpenAI. Consulte les details dans la source.",
       "short": "Annonce officielle a decouvrir.",
       "date": "2026-12-14T00:00:00.000Z",
       "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
       "badge": "Nouveau",
       "importance": 4,
       "platform": [
@@ -433,27 +538,6 @@
       "date": "2026-12-11T00:00:00.000Z",
       "source": "OpenAI",
       "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "badge": "Nouveau",
-      "importance": 4,
-      "platform": [
-        "iphone",
-        "windows"
-      ],
-      "free": true,
-      "noApi": true,
-      "kind": "web",
-      "icon": "✦",
-      "isLive": true
-    },
-    {
-      "id": "rss:/products/release-notes",
-      "category": "chatgpt",
-      "title": "GPT-6.3 Astra in ChatGPT, Codex, and the API",
-      "description": "Annonce officielle de OpenAI. Consulte les details dans la source.",
-      "short": "Annonce officielle a decouvrir.",
-      "date": "2026-12-11T00:00:00.000Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/products/release-notes#CL-20261211-APIP-665",
       "badge": "Nouveau",
       "importance": 4,
       "platform": [
@@ -748,90 +832,6 @@
       "date": "2026-12-06T11:09:03Z",
       "source": "GitHub · upstash/context7",
       "url": "https://github.com/upstash/context7/releases/tag/mcpb-v4.9.6",
-      "badge": "Nouveau",
-      "importance": 4,
-      "platform": [
-        "iphone",
-        "windows"
-      ],
-      "free": true,
-      "noApi": true,
-      "kind": "plugin",
-      "icon": "🧩",
-      "isLive": true
-    },
-    {
-      "id": "gh:upstash/context7:@upstash/context7-mcp@4.9.6",
-      "category": "plugins",
-      "title": "Context7 · @upstash/context7-mcp@4.9.6",
-      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
-      "short": "Nouvelle version disponible.",
-      "date": "2026-12-06T11:08:37Z",
-      "source": "GitHub · upstash/context7",
-      "url": "https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.6",
-      "badge": "Nouveau",
-      "importance": 4,
-      "platform": [
-        "iphone",
-        "windows"
-      ],
-      "free": true,
-      "noApi": true,
-      "kind": "plugin",
-      "icon": "🧩",
-      "isLive": true
-    },
-    {
-      "id": "gh:upstash/context7:mcpb-v4.9.5",
-      "category": "plugins",
-      "title": "Context7 · context7.mcpb 4.9.5",
-      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
-      "short": "Nouvelle version disponible.",
-      "date": "2026-12-05T21:48:05Z",
-      "source": "GitHub · upstash/context7",
-      "url": "https://github.com/upstash/context7/releases/tag/mcpb-v4.9.5",
-      "badge": "Nouveau",
-      "importance": 4,
-      "platform": [
-        "iphone",
-        "windows"
-      ],
-      "free": true,
-      "noApi": true,
-      "kind": "plugin",
-      "icon": "🧩",
-      "isLive": true
-    },
-    {
-      "id": "gh:ollama/ollama:v0.40.22",
-      "category": "local",
-      "title": "Ollama · v0.40.22",
-      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
-      "short": "Nouvelle version disponible.",
-      "date": "2026-12-05T16:41:42Z",
-      "source": "GitHub · ollama/ollama",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
-      "badge": "Nouveau",
-      "importance": 5,
-      "platform": [
-        "iphone",
-        "windows"
-      ],
-      "free": true,
-      "noApi": true,
-      "kind": "pc",
-      "icon": "🦙",
-      "isLive": true
-    },
-    {
-      "id": "gh:upstash/context7:mcpb-v4.9.4",
-      "category": "plugins",
-      "title": "Context7 · context7.mcpb 4.9.4",
-      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
-      "short": "Nouvelle version disponible.",
-      "date": "2026-12-04T11:36:40Z",
-      "source": "GitHub · upstash/context7",
-      "url": "https://github.com/upstash/context7/releases/tag/mcpb-v4.9.4",
       "badge": "Nouveau",
       "importance": 4,
       "platform": [
