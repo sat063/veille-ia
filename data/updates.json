@@ -1,9 +1,156 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-17T14:18:49.648Z",
+  "generatedAt": "2026-12-18T13:49:38.099Z",
   "timezone": "Europe/Paris",
   "schedule": "quotidien 08:17",
   "entries": [
+    {
+      "id": "gh:upstash/context7:mcpb-v4.9.15",
+      "category": "plugins",
+      "title": "Context7 · context7.mcpb 4.9.15",
+      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
+      "short": "Nouvelle version disponible.",
+      "date": "2026-12-18T13:27:10Z",
+      "source": "GitHub · upstash/context7",
+      "url": "https://github.com/upstash/context7/releases/tag/mcpb-v4.9.15",
+      "badge": "Nouveau",
+      "importance": 4,
+      "platform": [
+        "iphone",
+        "windows"
+      ],
+      "free": true,
+      "noApi": true,
+      "kind": "plugin",
+      "icon": "🧩",
+      "isLive": true
+    },
+    {
+      "id": "gh:upstash/context7:@upstash/context7-mcp@4.9.15",
+      "category": "plugins",
+      "title": "Context7 · @upstash/context7-mcp@4.9.15",
+      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
+      "short": "Nouvelle version disponible.",
+      "date": "2026-12-18T13:26:49Z",
+      "source": "GitHub · upstash/context7",
+      "url": "https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.15",
+      "badge": "Nouveau",
+      "importance": 4,
+      "platform": [
+        "iphone",
+        "windows"
+      ],
+      "free": true,
+      "noApi": true,
+      "kind": "plugin",
+      "icon": "🧩",
+      "isLive": true
+    },
+    {
+      "id": "gh:upstash/context7:ctx7@0.13.6",
+      "category": "plugins",
+      "title": "Context7 · ctx7@0.13.6",
+      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
+      "short": "Nouvelle version disponible.",
+      "date": "2026-12-18T13:26:46Z",
+      "source": "GitHub · upstash/context7",
+      "url": "https://github.com/upstash/context7/releases/tag/ctx7%400.13.6",
+      "badge": "Nouveau",
+      "importance": 4,
+      "platform": [
+        "iphone",
+        "windows"
+      ],
+      "free": true,
+      "noApi": true,
+      "kind": "plugin",
+      "icon": "🧩",
+      "isLive": true
+    },
+    {
+      "id": "gh:NousResearch/hermes-agent:v1.0.7",
+      "category": "automation",
+      "title": "Hermes Agent · Hermes Agent v1.0.7",
+      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
+      "short": "Nouvelle version disponible.",
+      "date": "2026-12-18T07:05:25Z",
+      "source": "GitHub · NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.7",
+      "badge": "Nouveau",
+      "importance": 5,
+      "platform": [
+        "iphone",
+        "windows"
+      ],
+      "free": true,
+      "noApi": true,
+      "kind": "pc",
+      "icon": "🤖",
+      "isLive": true
+    },
+    {
+      "id": "gh:openai/codex:rust-v0.179.0",
+      "category": "other",
+      "title": "Codex · 0.179.0",
+      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
+      "short": "Nouvelle version disponible.",
+      "date": "2026-12-17T22:51:58Z",
+      "source": "GitHub · openai/codex",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+      "badge": "Nouveau",
+      "importance": 4,
+      "platform": [
+        "iphone",
+        "windows"
+      ],
+      "free": true,
+      "noApi": true,
+      "kind": "web",
+      "icon": "💻",
+      "isLive": true
+    },
+    {
+      "id": "gh:ollama/ollama:v0.40.24",
+      "category": "local",
+      "title": "Ollama · v0.40.24",
+      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
+      "short": "Nouvelle version disponible.",
+      "date": "2026-12-17T22:05:01Z",
+      "source": "GitHub · ollama/ollama",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24",
+      "badge": "Nouveau",
+      "importance": 5,
+      "platform": [
+        "iphone",
+        "windows"
+      ],
+      "free": true,
+      "noApi": true,
+      "kind": "pc",
+      "icon": "🦙",
+      "isLive": true
+    },
+    {
+      "id": "gh:google-gemini/gemini-cli:v0.74.1",
+      "category": "other",
+      "title": "Gemini CLI · Release v0.74.1",
+      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
+      "short": "Nouvelle version disponible.",
+      "date": "2026-12-17T20:49:21Z",
+      "source": "GitHub · google-gemini/gemini-cli",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1",
+      "badge": "Nouveau",
+      "importance": 3,
+      "platform": [
+        "iphone",
+        "windows"
+      ],
+      "free": true,
+      "noApi": true,
+      "kind": "pc",
+      "icon": "💎",
+      "isLive": true
+    },
     {
       "id": "gh:upstash/context7:mcpb-v4.9.14",
       "category": "plugins",
@@ -320,14 +467,14 @@
       "isLive": true
     },
     {
-      "id": "rss:/business/customer-stories/coderabbit-design-production-codex",
+      "id": "rss:/business/customer-stories/mixi-codex",
       "category": "chatgpt",
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "title": "How teams across MIXI build software with Codex",
       "description": "Annonce officielle de OpenAI. Consulte les details dans la source.",
       "short": "Annonce officielle a decouvrir.",
       "date": "2026-12-14T00:00:00.000Z",
       "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
       "badge": "Nouveau",
       "importance": 4,
       "platform": [
@@ -341,14 +488,14 @@
       "isLive": true
     },
     {
-      "id": "rss:/business/customer-stories/mixi-codex",
+      "id": "rss:/business/customer-stories/coderabbit-design-production-codex",
       "category": "chatgpt",
-      "title": "How teams across MIXI build software with Codex",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
       "description": "Annonce officielle de OpenAI. Consulte les details dans la source.",
       "short": "Annonce officielle a decouvrir.",
       "date": "2026-12-14T00:00:00.000Z",
       "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
       "badge": "Nouveau",
       "importance": 4,
       "platform": [
@@ -685,153 +832,6 @@
       "date": "2026-12-08T12:45:01Z",
       "source": "GitHub · upstash/context7",
       "url": "https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.8",
-      "badge": "Nouveau",
-      "importance": 4,
-      "platform": [
-        "iphone",
-        "windows"
-      ],
-      "free": true,
-      "noApi": true,
-      "kind": "plugin",
-      "icon": "🧩",
-      "isLive": true
-    },
-    {
-      "id": "gh:upstash/context7:ctx7@0.13.2",
-      "category": "plugins",
-      "title": "Context7 · ctx7@0.13.2",
-      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
-      "short": "Nouvelle version disponible.",
-      "date": "2026-12-08T12:44:58Z",
-      "source": "GitHub · upstash/context7",
-      "url": "https://github.com/upstash/context7/releases/tag/ctx7%400.13.2",
-      "badge": "Nouveau",
-      "importance": 4,
-      "platform": [
-        "iphone",
-        "windows"
-      ],
-      "free": true,
-      "noApi": true,
-      "kind": "plugin",
-      "icon": "🧩",
-      "isLive": true
-    },
-    {
-      "id": "gh:NousResearch/hermes-agent:v1.0.0",
-      "category": "automation",
-      "title": "Hermes Agent · Hermes Agent v1.0.0 — The Olympus Release",
-      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
-      "short": "Nouvelle version disponible.",
-      "date": "2026-12-08T12:23:18Z",
-      "source": "GitHub · NousResearch/hermes-agent",
-      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
-      "badge": "Nouveau",
-      "importance": 5,
-      "platform": [
-        "iphone",
-        "windows"
-      ],
-      "free": true,
-      "noApi": true,
-      "kind": "pc",
-      "icon": "🤖",
-      "isLive": true
-    },
-    {
-      "id": "rss:/business/customer-stories/perplexity-builds-and-secures-codex",
-      "category": "chatgpt",
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "description": "Annonce officielle de OpenAI. Consulte les details dans la source.",
-      "short": "Annonce officielle a decouvrir.",
-      "date": "2026-12-08T08:00:00.000Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "badge": "Nouveau",
-      "importance": 4,
-      "platform": [
-        "iphone",
-        "windows"
-      ],
-      "free": true,
-      "noApi": true,
-      "kind": "web",
-      "icon": "✦",
-      "isLive": true
-    },
-    {
-      "id": "gh:upstash/context7:mcpb-v4.9.7",
-      "category": "plugins",
-      "title": "Context7 · context7.mcpb 4.9.7",
-      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
-      "short": "Nouvelle version disponible.",
-      "date": "2026-12-07T09:59:54Z",
-      "source": "GitHub · upstash/context7",
-      "url": "https://github.com/upstash/context7/releases/tag/mcpb-v4.9.7",
-      "badge": "Nouveau",
-      "importance": 4,
-      "platform": [
-        "iphone",
-        "windows"
-      ],
-      "free": true,
-      "noApi": true,
-      "kind": "plugin",
-      "icon": "🧩",
-      "isLive": true
-    },
-    {
-      "id": "gh:upstash/context7:@upstash/context7-mcp@4.9.7",
-      "category": "plugins",
-      "title": "Context7 · @upstash/context7-mcp@4.9.7",
-      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
-      "short": "Nouvelle version disponible.",
-      "date": "2026-12-07T09:59:23Z",
-      "source": "GitHub · upstash/context7",
-      "url": "https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.7",
-      "badge": "Nouveau",
-      "importance": 4,
-      "platform": [
-        "iphone",
-        "windows"
-      ],
-      "free": true,
-      "noApi": true,
-      "kind": "plugin",
-      "icon": "🧩",
-      "isLive": true
-    },
-    {
-      "id": "gh:google-gemini/gemini-cli:v0.72.1",
-      "category": "other",
-      "title": "Gemini CLI · Release v0.72.1",
-      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
-      "short": "Nouvelle version disponible.",
-      "date": "2026-12-07T09:17:40Z",
-      "source": "GitHub · google-gemini/gemini-cli",
-      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.1",
-      "badge": "Nouveau",
-      "importance": 3,
-      "platform": [
-        "iphone",
-        "windows"
-      ],
-      "free": true,
-      "noApi": true,
-      "kind": "pc",
-      "icon": "💎",
-      "isLive": true
-    },
-    {
-      "id": "gh:upstash/context7:mcpb-v4.9.6",
-      "category": "plugins",
-      "title": "Context7 · context7.mcpb 4.9.6",
-      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
-      "short": "Nouvelle version disponible.",
-      "date": "2026-12-06T11:09:03Z",
-      "source": "GitHub · upstash/context7",
-      "url": "https://github.com/upstash/context7/releases/tag/mcpb-v4.9.6",
       "badge": "Nouveau",
       "importance": 4,
       "platform": [
