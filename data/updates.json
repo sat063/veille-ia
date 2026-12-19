@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-18T13:49:38.099Z",
+  "generatedAt": "2026-12-19T13:13:04.476Z",
   "timezone": "Europe/Paris",
   "schedule": "quotidien 08:17",
   "entries": [
@@ -68,6 +68,48 @@
       "isLive": true
     },
     {
+      "id": "rss:/index/human-oversight-of-ai-research",
+      "category": "chatgpt",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "description": "Annonce officielle de OpenAI. Consulte les details dans la source.",
+      "short": "Annonce officielle a decouvrir.",
+      "date": "2026-12-18T11:30:00.000Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "badge": "Nouveau",
+      "importance": 4,
+      "platform": [
+        "iphone",
+        "windows"
+      ],
+      "free": true,
+      "noApi": true,
+      "kind": "web",
+      "icon": "✦",
+      "isLive": true
+    },
+    {
+      "id": "rss:/index/how-we-built-intelligent-ui",
+      "category": "chatgpt",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "description": "Annonce officielle de OpenAI. Consulte les details dans la source.",
+      "short": "Annonce officielle a decouvrir.",
+      "date": "2026-12-18T08:00:00.000Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "badge": "Nouveau",
+      "importance": 4,
+      "platform": [
+        "iphone",
+        "windows"
+      ],
+      "free": true,
+      "noApi": true,
+      "kind": "web",
+      "icon": "✦",
+      "isLive": true
+    },
+    {
       "id": "gh:NousResearch/hermes-agent:v1.0.7",
       "category": "automation",
       "title": "Hermes Agent · Hermes Agent v1.0.7",
@@ -86,6 +128,27 @@
       "noApi": true,
       "kind": "pc",
       "icon": "🤖",
+      "isLive": true
+    },
+    {
+      "id": "rss:/business/customer-stories/abundance-wealth-counselors",
+      "category": "chatgpt",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "description": "Annonce officielle de OpenAI. Consulte les details dans la source.",
+      "short": "Annonce officielle a decouvrir.",
+      "date": "2026-12-18T00:00:00.000Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "badge": "Nouveau",
+      "importance": 4,
+      "platform": [
+        "iphone",
+        "windows"
+      ],
+      "free": true,
+      "noApi": true,
+      "kind": "web",
+      "icon": "✦",
       "isLive": true
     },
     {
@@ -191,6 +254,27 @@
       "noApi": true,
       "kind": "plugin",
       "icon": "🧩",
+      "isLive": true
+    },
+    {
+      "id": "rss:/products/release-notes",
+      "category": "chatgpt",
+      "title": "Your dot on Apple Watch",
+      "description": "Annonce officielle de OpenAI. Consulte les details dans la source.",
+      "short": "Annonce officielle a decouvrir.",
+      "date": "2026-12-17T00:00:00.000Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/products/release-notes#CL-20261217-CHAT-680",
+      "badge": "Nouveau",
+      "importance": 4,
+      "platform": [
+        "iphone",
+        "windows"
+      ],
+      "free": true,
+      "noApi": true,
+      "kind": "web",
+      "icon": "✦",
       "isLive": true
     },
     {
@@ -404,27 +488,6 @@
       "isLive": true
     },
     {
-      "id": "rss:/products/release-notes",
-      "category": "chatgpt",
-      "title": "Email your dot on ChatGPT Plus",
-      "description": "Annonce officielle de OpenAI. Consulte les details dans la source.",
-      "short": "Annonce officielle a decouvrir.",
-      "date": "2026-12-15T00:00:00.000Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/products/release-notes#CL-20261215-CHAT-674",
-      "badge": "Nouveau",
-      "importance": 4,
-      "platform": [
-        "iphone",
-        "windows"
-      ],
-      "free": true,
-      "noApi": true,
-      "kind": "web",
-      "icon": "✦",
-      "isLive": true
-    },
-    {
       "id": "gh:ollama/ollama:v0.40.23",
       "category": "local",
       "title": "Ollama · v0.40.23",
@@ -488,14 +551,14 @@
       "isLive": true
     },
     {
-      "id": "rss:/business/customer-stories/coderabbit-design-production-codex",
+      "id": "rss:/business/customer-stories/ollive-ai-decisions-api",
       "category": "chatgpt",
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
       "description": "Annonce officielle de OpenAI. Consulte les details dans la source.",
       "short": "Annonce officielle a decouvrir.",
       "date": "2026-12-14T00:00:00.000Z",
       "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
       "badge": "Nouveau",
       "importance": 4,
       "platform": [
@@ -509,14 +572,14 @@
       "isLive": true
     },
     {
-      "id": "rss:/business/customer-stories/ollive-ai-decisions-api",
+      "id": "rss:/business/customer-stories/coderabbit-design-production-codex",
       "category": "chatgpt",
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
       "description": "Annonce officielle de OpenAI. Consulte les details dans la source.",
       "short": "Annonce officielle a decouvrir.",
       "date": "2026-12-14T00:00:00.000Z",
       "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
       "badge": "Nouveau",
       "importance": 4,
       "platform": [
@@ -779,69 +842,6 @@
       "noApi": true,
       "kind": "web",
       "icon": "💻",
-      "isLive": true
-    },
-    {
-      "id": "gh:google-gemini/gemini-cli:v0.73.0",
-      "category": "other",
-      "title": "Gemini CLI · Release v0.73.0",
-      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
-      "short": "Nouvelle version disponible.",
-      "date": "2026-12-08T22:45:44Z",
-      "source": "GitHub · google-gemini/gemini-cli",
-      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0",
-      "badge": "Nouveau",
-      "importance": 3,
-      "platform": [
-        "iphone",
-        "windows"
-      ],
-      "free": true,
-      "noApi": true,
-      "kind": "pc",
-      "icon": "💎",
-      "isLive": true
-    },
-    {
-      "id": "gh:upstash/context7:mcpb-v4.9.8",
-      "category": "plugins",
-      "title": "Context7 · context7.mcpb 4.9.8",
-      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
-      "short": "Nouvelle version disponible.",
-      "date": "2026-12-08T12:45:28Z",
-      "source": "GitHub · upstash/context7",
-      "url": "https://github.com/upstash/context7/releases/tag/mcpb-v4.9.8",
-      "badge": "Nouveau",
-      "importance": 4,
-      "platform": [
-        "iphone",
-        "windows"
-      ],
-      "free": true,
-      "noApi": true,
-      "kind": "plugin",
-      "icon": "🧩",
-      "isLive": true
-    },
-    {
-      "id": "gh:upstash/context7:@upstash/context7-mcp@4.9.8",
-      "category": "plugins",
-      "title": "Context7 · @upstash/context7-mcp@4.9.8",
-      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
-      "short": "Nouvelle version disponible.",
-      "date": "2026-12-08T12:45:01Z",
-      "source": "GitHub · upstash/context7",
-      "url": "https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.8",
-      "badge": "Nouveau",
-      "importance": 4,
-      "platform": [
-        "iphone",
-        "windows"
-      ],
-      "free": true,
-      "noApi": true,
-      "kind": "plugin",
-      "icon": "🧩",
       "isLive": true
     }
   ]
