@@ -1,9 +1,51 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-19T13:13:04.476Z",
+  "generatedAt": "2026-12-20T13:16:24.350Z",
   "timezone": "Europe/Paris",
   "schedule": "quotidien 08:17",
   "entries": [
+    {
+      "id": "gh:NousResearch/hermes-agent:v1.0.8",
+      "category": "automation",
+      "title": "Hermes Agent · Hermes Agent v1.0.8",
+      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
+      "short": "Nouvelle version disponible.",
+      "date": "2026-12-20T08:07:16Z",
+      "source": "GitHub · NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.8",
+      "badge": "Nouveau",
+      "importance": 5,
+      "platform": [
+        "iphone",
+        "windows"
+      ],
+      "free": true,
+      "noApi": true,
+      "kind": "pc",
+      "icon": "🤖",
+      "isLive": true
+    },
+    {
+      "id": "gh:ollama/ollama:v0.40.25",
+      "category": "local",
+      "title": "Ollama · v0.40.25",
+      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
+      "short": "Nouvelle version disponible.",
+      "date": "2026-12-19T09:09:59Z",
+      "source": "GitHub · ollama/ollama",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
+      "badge": "Nouveau",
+      "importance": 5,
+      "platform": [
+        "iphone",
+        "windows"
+      ],
+      "free": true,
+      "noApi": true,
+      "kind": "pc",
+      "icon": "🦙",
+      "isLive": true
+    },
     {
       "id": "gh:upstash/context7:mcpb-v4.9.15",
       "category": "plugins",
@@ -800,48 +842,6 @@
       "noApi": true,
       "kind": "plugin",
       "icon": "🧩",
-      "isLive": true
-    },
-    {
-      "id": "gh:upstash/context7:ctx7@0.13.3",
-      "category": "plugins",
-      "title": "Context7 · ctx7@0.13.3",
-      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
-      "short": "Nouvelle version disponible.",
-      "date": "2026-12-09T12:54:15Z",
-      "source": "GitHub · upstash/context7",
-      "url": "https://github.com/upstash/context7/releases/tag/ctx7%400.13.3",
-      "badge": "Nouveau",
-      "importance": 4,
-      "platform": [
-        "iphone",
-        "windows"
-      ],
-      "free": true,
-      "noApi": true,
-      "kind": "plugin",
-      "icon": "🧩",
-      "isLive": true
-    },
-    {
-      "id": "gh:openai/codex:rust-v0.175.0",
-      "category": "other",
-      "title": "Codex · 0.175.0",
-      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
-      "short": "Nouvelle version disponible.",
-      "date": "2026-12-09T01:53:45Z",
-      "source": "GitHub · openai/codex",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
-      "badge": "Nouveau",
-      "importance": 4,
-      "platform": [
-        "iphone",
-        "windows"
-      ],
-      "free": true,
-      "noApi": true,
-      "kind": "web",
-      "icon": "💻",
       "isLive": true
     }
   ]
