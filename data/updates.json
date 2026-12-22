@@ -1,9 +1,93 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-21T16:50:34.286Z",
+  "generatedAt": "2026-12-22T14:57:59.773Z",
   "timezone": "Europe/Paris",
   "schedule": "quotidien 08:17",
   "entries": [
+    {
+      "id": "gh:upstash/context7:mcpb-v4.9.19",
+      "category": "plugins",
+      "title": "Context7 · context7.mcpb 4.9.19",
+      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
+      "short": "Nouvelle version disponible.",
+      "date": "2026-12-22T14:23:12Z",
+      "source": "GitHub · upstash/context7",
+      "url": "https://github.com/upstash/context7/releases/tag/mcpb-v4.9.19",
+      "badge": "Nouveau",
+      "importance": 4,
+      "platform": [
+        "iphone",
+        "windows"
+      ],
+      "free": true,
+      "noApi": true,
+      "kind": "plugin",
+      "icon": "🧩",
+      "isLive": true
+    },
+    {
+      "id": "gh:upstash/context7:mcpb-v4.9.18",
+      "category": "plugins",
+      "title": "Context7 · context7.mcpb 4.9.18",
+      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
+      "short": "Nouvelle version disponible.",
+      "date": "2026-12-22T14:08:23Z",
+      "source": "GitHub · upstash/context7",
+      "url": "https://github.com/upstash/context7/releases/tag/mcpb-v4.9.18",
+      "badge": "Nouveau",
+      "importance": 4,
+      "platform": [
+        "iphone",
+        "windows"
+      ],
+      "free": true,
+      "noApi": true,
+      "kind": "plugin",
+      "icon": "🧩",
+      "isLive": true
+    },
+    {
+      "id": "gh:upstash/context7:mcpb-v4.9.17",
+      "category": "plugins",
+      "title": "Context7 · context7.mcpb 4.9.17",
+      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
+      "short": "Nouvelle version disponible.",
+      "date": "2026-12-22T11:29:16Z",
+      "source": "GitHub · upstash/context7",
+      "url": "https://github.com/upstash/context7/releases/tag/mcpb-v4.9.17",
+      "badge": "Nouveau",
+      "importance": 4,
+      "platform": [
+        "iphone",
+        "windows"
+      ],
+      "free": true,
+      "noApi": true,
+      "kind": "plugin",
+      "icon": "🧩",
+      "isLive": true
+    },
+    {
+      "id": "rss:/business/customer-stories/hebbia-gpt-6-3-astra",
+      "category": "chatgpt",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "description": "Annonce officielle de OpenAI. Consulte les details dans la source.",
+      "short": "Annonce officielle a decouvrir.",
+      "date": "2026-12-21T00:00:00.000Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "badge": "Nouveau",
+      "importance": 4,
+      "platform": [
+        "iphone",
+        "windows"
+      ],
+      "free": true,
+      "noApi": true,
+      "kind": "web",
+      "icon": "✦",
+      "isLive": true
+    },
     {
       "id": "gh:NousResearch/hermes-agent:v1.0.8",
       "category": "automation",
@@ -572,27 +656,6 @@
       "isLive": true
     },
     {
-      "id": "rss:/business/customer-stories/mixi-codex",
-      "category": "chatgpt",
-      "title": "How teams across MIXI build software with Codex",
-      "description": "Annonce officielle de OpenAI. Consulte les details dans la source.",
-      "short": "Annonce officielle a decouvrir.",
-      "date": "2026-12-14T00:00:00.000Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/mixi-codex",
-      "badge": "Nouveau",
-      "importance": 4,
-      "platform": [
-        "iphone",
-        "windows"
-      ],
-      "free": true,
-      "noApi": true,
-      "kind": "web",
-      "icon": "✦",
-      "isLive": true
-    },
-    {
       "id": "rss:/business/customer-stories/coderabbit-design-production-codex",
       "category": "chatgpt",
       "title": "At CodeRabbit, a designer turns ideas into software with Codex",
@@ -622,6 +685,27 @@
       "date": "2026-12-14T00:00:00.000Z",
       "source": "OpenAI",
       "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "badge": "Nouveau",
+      "importance": 4,
+      "platform": [
+        "iphone",
+        "windows"
+      ],
+      "free": true,
+      "noApi": true,
+      "kind": "web",
+      "icon": "✦",
+      "isLive": true
+    },
+    {
+      "id": "rss:/business/customer-stories/mixi-codex",
+      "category": "chatgpt",
+      "title": "How teams across MIXI build software with Codex",
+      "description": "Annonce officielle de OpenAI. Consulte les details dans la source.",
+      "short": "Annonce officielle a decouvrir.",
+      "date": "2026-12-14T00:00:00.000Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
       "badge": "Nouveau",
       "importance": 4,
       "platform": [
@@ -758,90 +842,6 @@
       "noApi": true,
       "kind": "web",
       "icon": "💻",
-      "isLive": true
-    },
-    {
-      "id": "gh:NousResearch/hermes-agent:v1.0.1",
-      "category": "automation",
-      "title": "Hermes Agent · Hermes Agent v1.0.1",
-      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
-      "short": "Nouvelle version disponible.",
-      "date": "2026-12-11T00:41:13Z",
-      "source": "GitHub · NousResearch/hermes-agent",
-      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.1",
-      "badge": "Nouveau",
-      "importance": 5,
-      "platform": [
-        "iphone",
-        "windows"
-      ],
-      "free": true,
-      "noApi": true,
-      "kind": "pc",
-      "icon": "🤖",
-      "isLive": true
-    },
-    {
-      "id": "rss:/business/customer-stories/mozilla-firefox-security",
-      "category": "chatgpt",
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "description": "Annonce officielle de OpenAI. Consulte les details dans la source.",
-      "short": "Annonce officielle a decouvrir.",
-      "date": "2026-12-11T00:00:00.000Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "badge": "Nouveau",
-      "importance": 4,
-      "platform": [
-        "iphone",
-        "windows"
-      ],
-      "free": true,
-      "noApi": true,
-      "kind": "web",
-      "icon": "✦",
-      "isLive": true
-    },
-    {
-      "id": "gh:upstash/context7:mcpb-v4.9.9",
-      "category": "plugins",
-      "title": "Context7 · context7.mcpb 4.9.9",
-      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
-      "short": "Nouvelle version disponible.",
-      "date": "2026-12-10T14:54:46Z",
-      "source": "GitHub · upstash/context7",
-      "url": "https://github.com/upstash/context7/releases/tag/mcpb-v4.9.9",
-      "badge": "Nouveau",
-      "importance": 4,
-      "platform": [
-        "iphone",
-        "windows"
-      ],
-      "free": true,
-      "noApi": true,
-      "kind": "plugin",
-      "icon": "🧩",
-      "isLive": true
-    },
-    {
-      "id": "gh:upstash/context7:@upstash/context7-mcp@4.9.9",
-      "category": "plugins",
-      "title": "Context7 · @upstash/context7-mcp@4.9.9",
-      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
-      "short": "Nouvelle version disponible.",
-      "date": "2026-12-10T14:54:10Z",
-      "source": "GitHub · upstash/context7",
-      "url": "https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.9",
-      "badge": "Nouveau",
-      "importance": 4,
-      "platform": [
-        "iphone",
-        "windows"
-      ],
-      "free": true,
-      "noApi": true,
-      "kind": "plugin",
-      "icon": "🧩",
       "isLive": true
     }
   ]
