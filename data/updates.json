@@ -1,9 +1,30 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-23T14:51:46.228Z",
+  "generatedAt": "2026-12-24T14:49:27.462Z",
   "timezone": "Europe/Paris",
   "schedule": "quotidien 08:17",
   "entries": [
+    {
+      "id": "gh:NousResearch/hermes-agent:v1.1.0",
+      "category": "automation",
+      "title": "Hermes Agent · Hermes Agent v1.1.0 — The Marquee Release",
+      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
+      "short": "Nouvelle version disponible.",
+      "date": "2026-12-23T20:36:48Z",
+      "source": "GitHub · NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0",
+      "badge": "Nouveau",
+      "importance": 5,
+      "platform": [
+        "iphone",
+        "windows"
+      ],
+      "free": true,
+      "noApi": true,
+      "kind": "pc",
+      "icon": "🤖",
+      "isLive": true
+    },
     {
       "id": "gh:openai/codex:rust-v0.180.0",
       "category": "other",
@@ -131,14 +152,14 @@
       "isLive": true
     },
     {
-      "id": "rss:/business/customer-stories/hebbia-gpt-6-3-astra",
+      "id": "rss:/products/release-notes",
       "category": "chatgpt",
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "title": "New features in ChatGPT for Financial Services",
       "description": "Annonce officielle de OpenAI. Consulte les details dans la source.",
       "short": "Annonce officielle a decouvrir.",
-      "date": "2026-12-21T00:00:00.000Z",
+      "date": "2026-12-22T00:00:00.000Z",
       "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "url": "https://openai.com/products/release-notes#CL-20261222-CHAT-687",
       "badge": "Nouveau",
       "importance": 4,
       "platform": [
@@ -152,14 +173,14 @@
       "isLive": true
     },
     {
-      "id": "rss:/products/release-notes",
+      "id": "rss:/business/customer-stories/hebbia-gpt-6-3-astra",
       "category": "chatgpt",
-      "title": "GPT-6.2 Cyber in the Responses API",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
       "description": "Annonce officielle de OpenAI. Consulte les details dans la source.",
       "short": "Annonce officielle a decouvrir.",
       "date": "2026-12-21T00:00:00.000Z",
       "source": "OpenAI",
-      "url": "https://openai.com/products/release-notes#CL-20261221-APIP-685",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
       "badge": "Nouveau",
       "importance": 4,
       "platform": [
@@ -821,27 +842,6 @@
       "noApi": true,
       "kind": "pc",
       "icon": "🤖",
-      "isLive": true
-    },
-    {
-      "id": "gh:openai/codex:rust-v0.177.3",
-      "category": "other",
-      "title": "Codex · 0.177.3",
-      "description": "Version officielle publiee sur GitHub. Consulter les notes avant installation.",
-      "short": "Nouvelle version disponible.",
-      "date": "2026-12-11T23:26:08Z",
-      "source": "GitHub · openai/codex",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
-      "badge": "Nouveau",
-      "importance": 4,
-      "platform": [
-        "iphone",
-        "windows"
-      ],
-      "free": true,
-      "noApi": true,
-      "kind": "web",
-      "icon": "💻",
       "isLive": true
     }
   ]
